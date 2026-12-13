@@ -47,3 +47,10 @@ Choose a public, appropriately licensed dataset. Write a reproducible analysis w
 ## Contributing
 
 Suggestions and corrections are welcome through issues and pull requests. Keep examples reproducible, state assumptions, and do not claim that a tutorial model is suitable for consequential decisions without domain review.
+
+## Dibyendu Banerjee's technical portfolio
+
+- [Building Intelligent Agents](https://github.com/dibyendu-banerjee/building-intelligent-agents) - practical AI agent architecture and MCP
+- [Context Engineering Patterns](https://github.com/dibyendu-banerjee/context-engineering-patterns) - memory, state, retrieval, RAG and context budgets
+- [Python for Data Engineers](https://github.com/dibyendu-banerjee/python-for-data-engineers) - production-minded Python data pipelines
+- [Theory and Practice of AI](https://github.com/dibyendu-banerjee/theory-practice-ai) - the AI and machine-learning book companion
